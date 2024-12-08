@@ -21,4 +21,8 @@ This recreation of the popular retro frogger game consists of a player-controlle
 The modules “_vga_frame_driver_” and “_vga_driver_” were borrowed from a project on Canvas called VGA_ON_DE1_SoC_2024.
 # Project Photos
 ## Game Screen
-![](IMG_9354.jpeg)
+![](https://i.imgur.com/RvWm3jI.jpeg)
+## Losing Screen
+![](https://i.imgur.com/8uVGjYF.jpeg)
+## Winning Screen
+![](https://i.imgur.com/rYmJyDV.jpeg)
